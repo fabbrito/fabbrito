@@ -8,22 +8,28 @@ Backend engineer: integrations, data and infrastructure · EE by training, dev b
   B2B startup: architecture, data modeling, backend, infrastructure and production operations, with
   other developers joining from time to time
 - These days, side projects that keep me learning (more on [fabbr.com.br](https://fabbr.com.br))
-- [Advent of Code](https://adventofcode.com) by hand every year since 2023, a language per year;
-  now [rewriting it in Rust](https://github.com/fabbrito/AoC-rust) to learn the language
+- [Advent of Code](https://adventofcode.com) by hand every year since 2023, now in
+  [one repo](https://github.com/fabbrito/AoC) with Rust, Python and Go: the agent tutors, never solves
 - Quick notes and experiments on my [Gist](https://gist.github.com/fabbrito)
 
 ### Projects
 
 - [magellan](https://fabbr.com.br/projects/magellan/): telemetry pipeline running continuously in
   production, from a Rust binary on a Raspberry Pi to Cloudflare and Grafana
+  ([device](https://github.com/fabbrito/magellan-device), [cloud](https://github.com/fabbrito/magellan-cloud))
 - [ansible-infra](https://github.com/fabbrito/ansible-infra): public Ansible collection for host
   baselines on cloud VMs and boards, with SSH hardening, firewall, fail2ban, Docker, Caddy, backups and
   monitoring
-- [burl](https://fabbr.com.br/projects/burl/): prototype payment ledger for the Brazilian market,
-  double entry on PostgreSQL
+- [burl](https://fabbr.com.br/projects/burl/): prototype payment reconciliation and ledger service for the
+  Brazilian market, headless and API-first, on AWS
+- [repokit](https://github.com/fabbrito/repokit): templates a repo copies, then owns: pinned tools, git
+  hooks, make targets and a CI check
+- [iris-device](https://github.com/fabbrito/iris-device): `no_std` Rust firmware for the ESP32-C6, an RGB
+  LED spiral with a live web page to watch and steer it
 - [control-lab](https://fabbr.com.br/projects/control-lab/): control systems from first principles
   in Python, built as production-shaped software
-- A lab of sorts bringing court-data knowledge and machine learning together (private, in progress)
+- In progress, private: a self-hosted document RAG, a machine learning lab with Brazilian court data
+  among its sources, and a simplified PIX as Java and Kafka services
 
 ---
 
@@ -43,6 +49,8 @@ Backend engineer: integrations, data and infrastructure · EE by training, dev b
 ### Infrastructure & Tooling
 
 [![Ansible](https://img.shields.io/badge/Ansible-EE0000?style=flat-square&logo=ansible&logoColor=white)](https://docs.ansible.com)
+[![OpenTofu](https://img.shields.io/badge/OpenTofu-FFDA18?style=flat-square&logo=opentofu&logoColor=black)](https://opentofu.org)
+[![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square)](https://aws.amazon.com)
 [![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)](https://www.docker.com)
 [![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)](https://www.kernel.org)
 [![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)](https://git-scm.com)

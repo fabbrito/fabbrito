@@ -9,23 +9,28 @@ Engenheiro backend: integrações, dados e infraestrutura · Engenheiro eletrici
   brasileira: arquitetura, modelagem de dados, backend, infraestrutura e operação em produção, com
   outros desenvolvedores entrando de tempos em tempos
 - Hoje, projetos paralelos que me mantêm aprendendo (mais em [fabbr.com.br](https://fabbr.com.br))
-- [Advent of Code](https://adventofcode.com) à mão todo ano desde 2023, uma linguagem por ano; agora
-  [reescrevendo em Rust](https://github.com/fabbrito/AoC-rust) para aprender a linguagem
+- [Advent of Code](https://adventofcode.com) à mão todo ano desde 2023, agora em
+  [um só repositório](https://github.com/fabbrito/AoC) com Rust, Python e Go: o agente ensina, nunca resolve
 - Anotações rápidas e experimentos no meu [Gist](https://gist.github.com/fabbrito)
 
 ### Projetos
 
 - [magellan](https://fabbr.com.br/projects/magellan/): pipeline de telemetria em produção contínua,
   de um binário em Rust num Raspberry Pi até a Cloudflare e o Grafana
+  ([dispositivo](https://github.com/fabbrito/magellan-device), [nuvem](https://github.com/fabbrito/magellan-cloud))
 - [ansible-infra](https://github.com/fabbrito/ansible-infra): coleção Ansible pública para a base de
   hosts em VMs na nuvem e em placas, com hardening de SSH, firewall, fail2ban, Docker, Caddy, backups e
   monitoramento
-- [burl](https://fabbr.com.br/projects/burl/): protótipo de ledger de pagamentos para o mercado
-  brasileiro, partidas dobradas sobre PostgreSQL
+- [burl](https://fabbr.com.br/projects/burl/): protótipo de serviço de conciliação e ledger de pagamentos
+  para o mercado brasileiro, headless e API-first, na AWS
+- [repokit](https://github.com/fabbrito/repokit): templates que um repositório copia e passa a manter:
+  ferramentas com versão fixada, git hooks, alvos de make e uma checagem de CI
+- [iris-device](https://github.com/fabbrito/iris-device): firmware em Rust `no_std` para o ESP32-C6, uma
+  espiral no LED RGB com uma página web ao vivo para acompanhar e controlar
 - [control-lab](https://fabbr.com.br/projects/control-lab/): sistemas de controle a partir de
   primeiros princípios em Python, feitos como software de produção
-- Uma espécie de laboratório que une conhecimento de dados judiciais e aprendizado de máquina
-  (privado, em andamento)
+- Em andamento, privados: um RAG de documentos self-hosted, um laboratório de aprendizado de máquina
+  com dados judiciais brasileiros entre as fontes, e um PIX simplificado em serviços Java e Kafka
 
 ---
 
@@ -45,6 +50,8 @@ Engenheiro backend: integrações, dados e infraestrutura · Engenheiro eletrici
 ### Infraestrutura & Ferramentas
 
 [![Ansible](https://img.shields.io/badge/Ansible-EE0000?style=flat-square&logo=ansible&logoColor=white)](https://docs.ansible.com)
+[![OpenTofu](https://img.shields.io/badge/OpenTofu-FFDA18?style=flat-square&logo=opentofu&logoColor=black)](https://opentofu.org)
+[![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square)](https://aws.amazon.com)
 [![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)](https://www.docker.com)
 [![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)](https://www.kernel.org)
 [![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)](https://git-scm.com)
