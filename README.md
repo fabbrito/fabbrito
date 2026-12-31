@@ -28,8 +28,8 @@ Backend engineer: integrations, data and infrastructure · EE by training, dev b
   LED spiral with a live web page to watch and steer it
 - [control-lab](https://fabbr.com.br/projects/control-lab/): control systems from first principles
   in Python, built as production-shaped software
-- In progress, private: a self-hosted document RAG, a machine learning lab with Brazilian court data
-  among its sources, and a simplified PIX as Java and Kafka services
+- In progress, private: a self-hosted document RAG, a machine learning lab, and a simplified PIX as Java and
+  Kafka services
 
 ---
 

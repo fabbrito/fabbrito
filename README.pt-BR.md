@@ -30,7 +30,7 @@ Engenheiro backend: integrações, dados e infraestrutura · Engenheiro eletrici
 - [control-lab](https://fabbr.com.br/projects/control-lab/): sistemas de controle a partir de
   primeiros princípios em Python, feitos como software de produção
 - Em andamento, privados: um RAG de documentos self-hosted, um laboratório de aprendizado de máquina
-  com dados judiciais brasileiros entre as fontes, e um PIX simplificado em serviços Java e Kafka
+  e um PIX simplificado em serviços Java e Kafka
 
 ---
 
