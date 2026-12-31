@@ -15,22 +15,23 @@ Engenheiro backend: integrações, dados e infraestrutura · Engenheiro eletrici
 
 ### Projetos
 
-- [magellan](https://fabbr.com.br/projects/magellan/): pipeline de telemetria em produção contínua,
-  de um binário em Rust num Raspberry Pi até a Cloudflare e o Grafana
+- [magellan](https://fabbr.com.br/pt-br/projects/magellan/): os dados do meu inversor solar, capturados em casa em vez de
+  desperdiçados na nuvem do fabricante: Rust num Raspberry Pi, Cloudflare e Grafana. Pausado por enquanto
   ([dispositivo](https://github.com/fabbrito/magellan-device), [nuvem](https://github.com/fabbrito/magellan-cloud))
 - [ansible-infra](https://github.com/fabbrito/ansible-infra): coleção Ansible pública para a base de
   hosts em VMs na nuvem e em placas, com hardening de SSH, firewall, fail2ban, Docker, Caddy, backups e
   monitoramento
-- [burl](https://fabbr.com.br/projects/burl/): protótipo de serviço de conciliação e ledger de pagamentos
-  para o mercado brasileiro, headless e API-first, na AWS
 - [repokit](https://github.com/fabbrito/repokit): templates que um repositório copia e passa a manter:
   ferramentas com versão fixada, git hooks, alvos de make e uma checagem de CI
 - [iris-device](https://github.com/fabbrito/iris-device): firmware em Rust `no_std` para o ESP32-C6, uma
   espiral no LED RGB com uma página web ao vivo para acompanhar e controlar
-- [control-lab](https://fabbr.com.br/projects/control-lab/): sistemas de controle a partir de
+- [control-lab](https://fabbr.com.br/pt-br/projects/control-lab/): sistemas de controle a partir de
   primeiros princípios em Python, feitos como software de produção
-- Em andamento, privados: um RAG de documentos self-hosted, um laboratório de aprendizado de máquina
-  e um PIX simplificado em serviços Java e Kafka
+- Privados, cada um com sua página: [parker](https://fabbr.com.br/pt-br/projects/parker/), texto de documentos
+  em que um agente pode confiar e que ele pode conferir;
+  [cassini](https://fabbr.com.br/pt-br/projects/cassini/), um laboratório de machine learning;
+  [mini-pix](https://fabbr.com.br/pt-br/projects/mini-pix/), um PIX simplificado em Java e Kafka;
+  [skylab](https://fabbr.com.br/pt-br/projects/skylab/), um sandbox para agentes de IA
 
 ---
 

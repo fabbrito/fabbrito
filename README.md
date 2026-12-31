@@ -14,22 +14,22 @@ Backend engineer: integrations, data and infrastructure · EE by training, dev b
 
 ### Projects
 
-- [magellan](https://fabbr.com.br/projects/magellan/): telemetry pipeline running continuously in
-  production, from a Rust binary on a Raspberry Pi to Cloudflare and Grafana
+- [magellan](https://fabbr.com.br/projects/magellan/): my solar inverter's data, captured at home instead of wasted
+  in its manufacturer's cloud: Rust on a Raspberry Pi, Cloudflare and Grafana. Paused for now
   ([device](https://github.com/fabbrito/magellan-device), [cloud](https://github.com/fabbrito/magellan-cloud))
 - [ansible-infra](https://github.com/fabbrito/ansible-infra): public Ansible collection for host
   baselines on cloud VMs and boards, with SSH hardening, firewall, fail2ban, Docker, Caddy, backups and
   monitoring
-- [burl](https://fabbr.com.br/projects/burl/): prototype payment reconciliation and ledger service for the
-  Brazilian market, headless and API-first, on AWS
 - [repokit](https://github.com/fabbrito/repokit): templates a repo copies, then owns: pinned tools, git
   hooks, make targets and a CI check
 - [iris-device](https://github.com/fabbrito/iris-device): `no_std` Rust firmware for the ESP32-C6, an RGB
   LED spiral with a live web page to watch and steer it
 - [control-lab](https://fabbr.com.br/projects/control-lab/): control systems from first principles
   in Python, built as production-shaped software
-- In progress, private: a self-hosted document RAG, a machine learning lab, and a simplified PIX as Java and
-  Kafka services
+- Private, each with a page: [parker](https://fabbr.com.br/projects/parker/), document text an agent can
+  trust and check; [cassini](https://fabbr.com.br/projects/cassini/), a machine learning lab;
+  [mini-pix](https://fabbr.com.br/projects/mini-pix/), a simplified PIX in Java and Kafka;
+  [skylab](https://fabbr.com.br/projects/skylab/), a sandbox for AI agents
 
 ---
 
